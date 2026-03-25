@@ -1,23 +1,7 @@
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import './App.css';
-
-function Home() {
-  return (
-    <div>
-      <h2>Home</h2>
-      <p>Welcome to the home page!</p>
-    </div>
-  );
-}
-
-function About() {
-  return (
-    <div>
-      <h2>About</h2>
-      <p>This is a simple React SPA with React Router.</p>
-    </div>
-  );
-}
+import Home from './views/Home';
+import About from './views/About';
 
 function App() {
   return (
