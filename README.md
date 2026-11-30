@@ -1,6 +1,22 @@
 # React SPA with React Router
 
-This is a simple single-page application built with React and React Router.
+A small single-page application built with React, React Router and Tailwind CSS.
+
+## Features
+
+- Home, About and Contact pages
+- Client-side routing with React Router
+- Active page highlighting in the navigation
+- "Page not found" view for unknown URLs
+- Responsive header styled with Tailwind CSS
+
+## Tech Stack
+
+- [React](https://react.dev/) 18
+- [React Router](https://reactrouter.com/) 6
+- [Tailwind CSS](https://tailwindcss.com/) 3
+- [Vite](https://vite.dev/) 4
+- [ESLint](https://eslint.org/) 9
 
 ## Getting Started
 
@@ -8,18 +24,15 @@ This is a simple single-page application built with React and React Router.
 2. Start the development server: `npm run dev`
 3. Open http://localhost:5173 in your browser
 
-## Features
-
-- Home page
-- About page
-- Client-side routing with React Router
-
 ## Project Structure
 
-- `src/App.jsx` - Main app component with routing
 - `src/main.jsx` - Entry point
-- `src/index.css` - Global styles
+- `src/App.jsx` - Layout, navigation and routes
+- `src/views/` - One component per page
+- `src/index.css` - Tailwind directives and global styles
 - `public/` - Static assets
+- `tailwind.config.js` - Tailwind theme and content paths
+- `postcss.config.js` - PostCSS plugins
 - `vite.config.js` - Vite configuration
 
 ## Scripts
@@ -27,3 +40,4 @@ This is a simple single-page application built with React and React Router.
 - `npm run dev` - Start development server
 - `npm run build` - Build for production
 - `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
