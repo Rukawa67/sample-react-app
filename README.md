@@ -4,7 +4,7 @@
 
 A React single-page app that documents itself. Each of its main tools has a page explaining how the app uses it, with example code.
 
-**Live demo:** [sra.alianzagyc.com](https://sra.alianzagyc.com/)
+**Live demo:** [sra.carlangas.dev](https://sra.carlangas.dev/)
 
 ![Home page with a headline, two buttons and cards for the main tools](docs/screenshots/home.png)
 
