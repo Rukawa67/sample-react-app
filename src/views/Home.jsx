@@ -9,7 +9,7 @@ export default function Home() {
         <p className="inline-block rounded-full border border-brand/40 bg-brand/10 px-4 py-1 text-xs font-semibold text-brand-light">
           React · React Router · Tailwind CSS · Vite
         </p>
-        <h1 className="mt-6 text-4xl font-extrabold leading-tight sm:text-6xl sm:leading-tight">
+        <h1 className="mt-6 text-[clamp(1.5rem,8vw,2.25rem)] font-extrabold leading-tight sm:text-5xl sm:leading-tight md:text-6xl md:leading-tight">
           A tour of a{' '}
           <span className="block bg-gradient-to-r from-brand-light to-sky-400 bg-clip-text text-transparent">
             React single-page app
