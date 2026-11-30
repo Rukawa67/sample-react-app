@@ -1,14 +1,16 @@
 import { BrowserRouter as Router, Routes, Route, NavLink } from 'react-router-dom';
 import Home from './views/Home';
 import About from './views/About';
+import Stack from './views/Stack';
+import StackItem from './views/StackItem';
 import Contact from './views/Contact';
 import NotFound from './views/NotFound';
 
 function App() {
   const navClass = ({ isActive }) =>
     isActive
-      ? 'rounded-full bg-brand px-4 py-2 text-sm font-medium text-white shadow-sm shadow-brand/40 transition hover:bg-brand-dark'
-      : 'rounded-full border border-slate-600 bg-slate-800 px-4 py-2 text-sm font-medium text-slate-100 transition hover:border-slate-400 hover:bg-slate-700';
+      ? 'inline-block rounded-full bg-brand px-4 py-2 text-sm font-medium text-white shadow-sm shadow-brand/40 transition hover:bg-brand-dark'
+      : 'inline-block rounded-full border border-slate-600 bg-slate-800 px-4 py-2 text-sm font-medium text-slate-100 transition hover:border-slate-400 hover:bg-slate-700';
 
   return (
     <Router>
@@ -20,7 +22,7 @@ function App() {
                 Sample React App
               </NavLink>
               <p className="mt-1 text-sm text-slate-400">
-                Modern SPA navigation with React Router.
+                A guided tour of the tools behind this app.
               </p>
             </div>
             <nav>
@@ -28,6 +30,11 @@ function App() {
                 <li>
                   <NavLink to="/" className={navClass} end>
                     Home
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink to="/stack" className={navClass}>
+                    Stack
                   </NavLink>
                 </li>
                 <li>
@@ -48,6 +55,8 @@ function App() {
         <main className="mt-8 rounded-[2rem] border border-slate-700 bg-slate-900/95 p-6 shadow-xl backdrop-blur-xl sm:p-8">
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/stack" element={<Stack />} />
+            <Route path="/stack/:slug" element={<StackItem />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="*" element={<NotFound />} />
