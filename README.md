@@ -19,10 +19,12 @@ A small single-page application built with React, React Router and Tailwind CSS.
 - [React](https://react.dev/) 18
 - [React Router](https://reactrouter.com/) 6
 - [Tailwind CSS](https://tailwindcss.com/) 3
-- [Vite](https://vite.dev/) 4
+- [Vite](https://vite.dev/) 8
 - [ESLint](https://eslint.org/) 9
 
 ## Getting Started
+
+Requires Node.js 20.19+ or 22.12+.
 
 1. Install dependencies: `npm install`
 2. Start the development server: `npm run dev`
