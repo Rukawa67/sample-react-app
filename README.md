@@ -12,7 +12,8 @@ A small single-page application built with React, React Router and Tailwind CSS.
 - Client-side routing with React Router
 - Active page highlighting in the navigation
 - "Page not found" view for unknown URLs
-- Responsive header styled with Tailwind CSS
+- Responsive layout styled with Tailwind CSS
+- Manrope, Open Sans and Roboto Mono from Google Fonts
 
 ## Tech Stack
 
