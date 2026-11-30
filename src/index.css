@@ -2,53 +2,56 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  color-scheme: dark;
-  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  font-size: 18px;
-  line-height: 1.5;
-  color: #cbd5e1;
-  background-color: #0f172a;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@layer base {
+  html {
+    @apply scroll-smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    @apply min-h-screen bg-slate-950 font-sans leading-relaxed text-slate-300 antialiased;
+    background-image: radial-gradient(60rem 32rem at 50% -8rem, rgb(124 58 237 / 0.22), transparent);
+    background-repeat: no-repeat;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display tracking-tight text-slate-50;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-brand-light;
+  }
 }
 
-html {
-  scroll-behavior: smooth;
+@layer components {
+  .card {
+    @apply rounded-2xl border border-white/10 bg-white/[0.03];
+  }
+
+  .button-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-brand px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-brand/25 transition-colors hover:bg-violet-500;
+  }
+
+  .button-secondary {
+    @apply inline-flex items-center justify-center rounded-lg border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-semibold text-slate-100 transition-colors hover:border-white/30 hover:bg-white/10;
+  }
+
+  .section-title {
+    @apply text-lg font-bold;
+  }
 }
 
-body {
-  margin: 0;
-  min-height: 100vh;
-  background: radial-gradient(circle at top, rgba(59, 130, 246, 0.18), transparent 18%),
-    linear-gradient(180deg, #020617 0%, #0f172a 55%, #071229 100%);
-}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 
-#root {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 0 20px 40px;
-}
-
-h1,
-h2 {
-  font-weight: 700;
-  color: #f8fafc;
-}
-
-h1 {
-  font-size: 3rem;
-  margin: 0;
-}
-
-h2 {
-  font-size: 1.5rem;
-  margin-bottom: 0.75rem;
-}
-
-p {
-  margin: 0;
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
 }
