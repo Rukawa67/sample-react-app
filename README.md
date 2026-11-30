@@ -1,5 +1,7 @@
 # React SPA with React Router
 
+[![CI](https://github.com/Rukawa67/sample-react-app/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Rukawa67/sample-react-app/actions/workflows/ci.yml)
+
 A small single-page application built with React, React Router and Tailwind CSS.
 
 ## Features
@@ -47,3 +49,7 @@ A small single-page application built with React, React Router and Tailwind CSS.
 - `npm run build` - Build for production
 - `npm run preview` - Preview production build
 - `npm run lint` - Run ESLint
+
+## Continuous Integration
+
+GitHub Actions installs dependencies, runs lint and builds the app on pull requests to `master` and on pushes to `master`. The workflow is in `.github/workflows/ci.yml`.
