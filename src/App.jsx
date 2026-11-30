@@ -1,38 +1,57 @@
-import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, NavLink } from 'react-router-dom';
 import './App.css';
-
-function Home() {
-  return (
-    <div>
-      <h2>Home</h2>
-      <p>Welcome to the home page!</p>
-    </div>
-  );
-}
-
-function About() {
-  return (
-    <div>
-      <h2>About</h2>
-      <p>This is a simple React SPA with React Router.</p>
-    </div>
-  );
-}
+import Home from './views/Home';
+import About from './views/About';
+import Contact from './views/Contact';
 
 function App() {
+  const navClass = ({ isActive }) =>
+    isActive
+      ? 'rounded-full bg-brand px-4 py-2 text-sm font-medium text-white shadow-sm shadow-brand/40 transition hover:bg-brand-dark'
+      : 'rounded-full border border-slate-600 bg-slate-800 px-4 py-2 text-sm font-medium text-slate-100 transition hover:border-slate-400 hover:bg-slate-700';
+
   return (
     <Router>
-      <div>
-        <nav>
-          <ul>
-            <li><Link to="/">Home</Link></li>
-            <li><Link to="/about">About</Link></li>
-          </ul>
-        </nav>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
-        </Routes>
+      <div className="w-full max-w-6xl">
+        <header className="mx-auto mt-8 rounded-[2rem] border border-slate-700 bg-slate-950/95 p-6 shadow-nav backdrop-blur-xl sm:p-8">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <NavLink to="/" className="text-xl font-semibold text-slate-100 tracking-tight">
+                Sample React App
+              </NavLink>
+              <p className="mt-1 text-sm text-slate-400">
+                Modern SPA navigation with React Router.
+              </p>
+            </div>
+            <nav>
+              <ul className="flex flex-wrap items-center justify-center gap-3">
+                <li>
+                  <NavLink to="/" className={navClass} end>
+                    Home
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink to="/about" className={navClass}>
+                    About
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink to="/contact" className={navClass}>
+                    Contact
+                  </NavLink>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </header>
+
+        <main className="mt-8 rounded-[2rem] border border-slate-700 bg-slate-900/95 p-6 shadow-xl backdrop-blur-xl sm:p-8">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/contact" element={<Contact />} />
+          </Routes>
+        </main>
       </div>
     </Router>
   );
