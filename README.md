@@ -21,10 +21,11 @@ A small single-page application built with React, React Router and Tailwind CSS.
 - [Tailwind CSS](https://tailwindcss.com/) 3
 - [Vite](https://vite.dev/) 8
 - [ESLint](https://eslint.org/) 9
+- [Vitest](https://vitest.dev/) 5 with [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/)
 
 ## Getting Started
 
-Requires Node.js 20.19+ or 22.12+.
+Requires Node.js 22.22.2+, 24.15+ or 26+.
 
 1. Install dependencies: `npm install`
 2. Start the development server: `npm run dev`
@@ -32,17 +33,19 @@ Requires Node.js 20.19+ or 22.12+.
 
 ## Project Structure
 
-- `src/main.jsx` - Entry point
+- `src/main.jsx` - Entry point and router setup
 - `src/App.jsx` - Layout, navigation and routes
 - `src/views/` - One component per page
 - `src/components/` - Shared components
 - `src/demos/` - Interactive examples
 - `src/data/stack.js` - Content for the tech stack pages
 - `src/index.css` - Tailwind directives and global styles
+- `src/test/setup.js` - Test setup
+- `*.test.jsx` - Tests, next to the code they cover
 - `public/` - Static assets
 - `tailwind.config.js` - Tailwind theme and content paths
 - `postcss.config.js` - PostCSS plugins
-- `vite.config.js` - Vite configuration
+- `vite.config.js` - Vite and Vitest configuration
 - `vercel.json` - Rewrite rule for deploying to Vercel
 
 ## Scripts
@@ -51,7 +54,9 @@ Requires Node.js 20.19+ or 22.12+.
 - `npm run build` - Build for production
 - `npm run preview` - Preview production build
 - `npm run lint` - Run ESLint
+- `npm test` - Run the tests once
+- `npm run test:watch` - Rerun tests as files change
 
 ## Continuous Integration
 
-GitHub Actions installs dependencies, runs lint and builds the app on pull requests to `master` and on pushes to `master`. The workflow is in `.github/workflows/ci.yml`.
+GitHub Actions installs dependencies, runs lint and tests, and builds the app on pull requests to `master` and on pushes to `master`. The workflow is in `.github/workflows/ci.yml`.
