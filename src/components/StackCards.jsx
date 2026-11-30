@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import { stack } from '../data/stack';
 
 export default function StackCards() {

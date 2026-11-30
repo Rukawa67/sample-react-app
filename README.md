@@ -17,7 +17,7 @@ A small single-page application built with React, React Router and Tailwind CSS.
 ## Tech Stack
 
 - [React](https://react.dev/) 18
-- [React Router](https://reactrouter.com/) 6
+- [React Router](https://reactrouter.com/) 7
 - [Tailwind CSS](https://tailwindcss.com/) 3
 - [Vite](https://vite.dev/) 8
 - [ESLint](https://eslint.org/) 9

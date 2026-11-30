@@ -1,4 +1,4 @@
-import { Link, useParams } from 'react-router-dom';
+import { Link, useParams } from 'react-router';
 import CodeBlock from '../components/CodeBlock';
 import { stack } from '../data/stack';
 import NotFound from './NotFound';
