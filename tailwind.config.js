@@ -1,3 +1,5 @@
+import defaultTheme from 'tailwindcss/defaultTheme'
+
 export default {
   content: ['./index.html', './src/**/*.{js,jsx,ts,tsx}'],
   theme: {
@@ -9,8 +11,11 @@ export default {
           dark: '#4c1d95',
         },
       },
-      boxShadow: {
-        nav: '0 24px 80px rgba(15, 23, 42, 0.08)',
+      // Loaded from Google Fonts in index.html.
+      fontFamily: {
+        sans: ['"Open Sans"', ...defaultTheme.fontFamily.sans],
+        display: ['Manrope', ...defaultTheme.fontFamily.sans],
+        mono: ['"Roboto Mono"', ...defaultTheme.fontFamily.mono],
       },
     },
   },

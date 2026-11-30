@@ -20,6 +20,7 @@ export const packages = [
 export const stack = [
   {
     slug: 'react',
+    category: 'UI library',
     name: 'React',
     summary: 'A library for building user interfaces from components.',
     usage:
@@ -31,6 +32,7 @@ export const stack = [
   },
   {
     slug: 'react-router',
+    category: 'Routing',
     name: 'React Router',
     summary: 'Client-side routing that picks what to show from the URL, without a full page reload.',
     usage:
@@ -42,6 +44,7 @@ export const stack = [
   },
   {
     slug: 'tailwind',
+    category: 'Styling',
     name: 'Tailwind CSS',
     summary: 'A CSS framework where you style elements by combining small utility classes.',
     usage:
@@ -53,6 +56,7 @@ export const stack = [
   },
   {
     slug: 'vite',
+    category: 'Build tool',
     name: 'Vite',
     summary: 'A development server and build tool for web projects.',
     usage:
@@ -64,6 +68,7 @@ export const stack = [
   },
   {
     slug: 'vercel',
+    category: 'Hosting',
     name: 'Vercel',
     summary: 'A hosting platform that can build and deploy a project from its Git repository.',
     usage:

@@ -15,7 +15,7 @@ function renderAt(path) {
   return user;
 }
 
-const pageTitle = () => screen.getByRole('heading', { level: 2 });
+const pageTitle = () => screen.getByRole('heading', { level: 1 });
 const navLink = (name) =>
   within(screen.getByRole('navigation')).getByRole('link', { name });
 
