@@ -5,6 +5,8 @@ A small single-page application built with React, React Router and Tailwind CSS.
 ## Features
 
 - Home, About and Contact pages
+- Tech stack overview, with a page for React, React Router, Tailwind CSS, Vite and Vercel
+- Interactive examples with their source code
 - Client-side routing with React Router
 - Active page highlighting in the navigation
 - "Page not found" view for unknown URLs
@@ -29,11 +31,15 @@ A small single-page application built with React, React Router and Tailwind CSS.
 - `src/main.jsx` - Entry point
 - `src/App.jsx` - Layout, navigation and routes
 - `src/views/` - One component per page
+- `src/components/` - Shared components
+- `src/demos/` - Interactive examples
+- `src/data/stack.js` - Content for the tech stack pages
 - `src/index.css` - Tailwind directives and global styles
 - `public/` - Static assets
 - `tailwind.config.js` - Tailwind theme and content paths
 - `postcss.config.js` - PostCSS plugins
 - `vite.config.js` - Vite configuration
+- `vercel.json` - Rewrite rule for deploying to Vercel
 
 ## Scripts
 
